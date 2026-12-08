@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathuri Niranjan | Python Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR (sticky + responsive) -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Niranjan<span>.P</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="https://drive.google.com/your-resume-link" target="_blank" class="btn btn-primary">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+  <div class="container hero-inner">
+    <div>
+      <p class="hello">Hello, I am</p>
+      <h1>Pathuri Niranjan, <span><br/>Python Full Stack Developer</span></h1>
+      <p class="intro">Aspiring Python Full Stack Developer passionate about building responsive web applications, solving problems, and continuously learning new technologies.</p>
+      <div class="btn-row">
+        <a href="https://drive.google.com/your-resume-link" target="_blank" class="btn btn-primary">View Resume</a>
+        <a href="Asha_Rao_Resume.pdf" download class="btn btn-outline">Download Resume</a>
+      </div>
+    </div>
+    <!-- Replace profile.jpg with your own professional photo -->
+    <img src="pathuri_niranjan.jpeg" alt="Niranjan" class="profile" onerror="this.src='https://placehold.co/400x400?text=Your+Photo'">
+  </div>
+</section>
+
+<!-- ABOUT + EDUCATION TIMELINE -->
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p class="sub">Master of Coputer Applications graduate who learns by building. Completed the Nxtwave Intensive MERN stack program and enjoys turning ideas into working, deployed products.</p>
+    <div class="stats">
+      <div class="card"><strong>300+</strong><span>hours of hands-on coding</span></div>
+    </div>
+    <h3>Education</h3>
+    <div class="timeline">
+      <div class="card t-item"><small>2026 to 2027</small><h4>Nxtwave Intensive, Python Full Stack Program</h4><p>Hyderabad. 30 weeks of project-based training.</p></div>
+      <div class="card t-item"><small>2024 to 2026</small><h4>Master of Computer Applications</h4><p>S V College of Engineering, Tirupati. CGPA: 8.3 / 10.</p></div>
+      <div class="card t-item"><small>2021 to 2024</small><h4>Bachelor of Commerce (Computer Applications) </h4><p>Emeralds Degree College, Tirupati. CGPA: 8.2 / 10.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS (filled by script.js) -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2>Skills</h2>
+    <p class="sub">The technologies and tools used to build the projects below.</p>
+    <h3>Tech skills</h3><div class="skill-grid" id="techSkills"></div>
+    <h3>Tools</h3><div class="skill-grid" id="tools"></div>
+  </div>
+</section>
+
+<!-- PROJECTS (filled by script.js) -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+    <p class="sub">My best projects. Each card shows everything at first glance.</p>
+    <div class="project-grid" id="projectGrid"></div>
+    <!-- <button class="btn btn-outline center" id="moreBtn">View more projects</button> -->
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container contact-grid">
+    <div>
+      <h2>Contact</h2>
+      <p class="sub">Open to Full Stack Developer roles and internships.</p>
+      <a class="card c-item" href="https://www.linkedin.com/in/niranjanpathuri/" target="_blank"><small>LinkedIn</small>linkedin.com/in/niranjanpathuri</a>
+      <a class="card c-item" href="https://github.com/niranjanpathuri" target="_blank"><small>GitHub</small>github.com/niranjanpathuri</a>
+      <a class="card c-item" href="mailto:niranjanpathuri04@gmail.com"><small>Email</small>niranjanpathuri04@gmail.com</a>
+      <a class="card c-item" href="tel:+916304027416"><small>Phone</small>+91 6304027416</a>
+    </div>
+    <!-- Create a free form at formspree.io and paste your form ID below -->
+    <form class="card form" action="https://formspree.io/f/xkjbgybw" method="POST">
+      <h3>Send a message</h3>
+      <label>Name<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Pathuri Niranjan</footer>
+<script src="script.js"></script>
+</body>
+</html>
