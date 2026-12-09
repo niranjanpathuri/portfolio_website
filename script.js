@@ -23,7 +23,7 @@ const projects = [
 {
   title: "Udemy Static Clone",
   desc: "Static recreation of the Udemy learning platform with structured course sections, organized content and a user-friendly interface.",
-  stack: ["HTML", "CSS", "Flexbox", "Media Queries"],
+  stack: ["HTML", "CSS", "CSS Grid", "Flexbox", "Media Queries"],
   github: "https://github.com/niranjanpathuri/udemyclone",
   live: "https://niranjanpathuri.github.io/udemyclone/",
   img: "https://res.cloudinary.com/ktbo5bcv/image/upload/v1796741906/Screenshot_2026-12-08_202759.png"
